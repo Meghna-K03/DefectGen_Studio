@@ -1,0 +1,43 @@
+{
+  "architecture": "resnet18",
+  "num_classes": 2,
+  "class_names": [
+    "Defect-free",
+    "Defective"
+  ],
+  "image_size": 224,
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "best_validation_macro_f1": 0.9452113722576356,
+  "best_epoch": 14,
+  "class_weights": [
+    0.5590881705284119,
+    4.730964660644531
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "checkpoint_path": "models/baseline/baseline_resnet18.pth",
+  "checkpoint_size_bytes": 44789515,
+  "backup_extracted_dir": "models/baseline_resnet18/",
+  "num_batches_tracked": 826,
+  "recovery_method": "Re-serialized from verified extracted PyTorch archive models/baseline_resnet18/ (backup preserved untouched).",
+  "phase0_verification_environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "torch": "2.14.1+cu130",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "timestamp_utc": "2026-11-26T13:28:54.742373+00:00"
+  }
+}

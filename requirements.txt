@@ -1,0 +1,37 @@
+# =============================================================================
+# DefectGen Studio — Python Dependencies
+# =============================================================================
+# Portable dependency specification without platform-specific CUDA wheel tags.
+# Install PyTorch/torchvision matching your local CUDA or cloud GPU runtime:
+#   https://pytorch.org/get-started/locally/
+#
+# Verified local environment (Windows, Python 3.12.10, RTX 4050 6 GB):
+#   torch 2.14.1+cu130, torchvision 0.29.1+cu130, pandas 3.1.0, numpy 2.5.4,
+#   pillow 13.0.0, scikit-learn 1.9.1, matplotlib 3.11.2, scipy 1.18.1
+#
+# Verified cloud GPU environment (Colab L4, legacy SDXL notebooks):
+#   diffusers 0.42.1 / 0.43.0, transformers 5.22.1 / 5.24.1, accelerate 1.15.0,
+#   opencv-python-headless 4.14.0
+# =============================================================================
+
+# --- Core data processing, classification & evaluation (Phases 0-2, 5-6) ---
+torch
+torchvision
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+scipy
+tqdm
+
+# --- Diffusion generation & quality review (Phases 3-4, cloud GPU recommended) ---
+diffusers
+transformers
+accelerate
+safetensors
+scikit-image
+opencv-python-headless
+
+# --- Website / application (Phase 7) ---
+gradio

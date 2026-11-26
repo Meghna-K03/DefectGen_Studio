@@ -1,0 +1,36 @@
+{
+  "dataset": "KolektorSDD2",
+  "task": "Image-level binary surface-defect classification (0=Defect-free, 1=Defective)",
+  "total_images": 3335,
+  "total_defect_free": 2979,
+  "total_defective": 356,
+  "excluded_unpaired_files": [
+    "10301 (copy).png",
+    "10301_GT (copy).png"
+  ],
+  "cross_split_overlap": 0,
+  "exact_duplicates_sha256_and_rgb": 0,
+  "splits": {
+    "train": {
+      "manifest": "data/splits/train.csv",
+      "total": 1864,
+      "defect_free_0": 1667,
+      "defective_1": 197,
+      "defective_percentage": 10.57
+    },
+    "validation": {
+      "manifest": "data/splits/validation.csv",
+      "total": 467,
+      "defect_free_0": 418,
+      "defective_1": 49,
+      "defective_percentage": 10.49
+    },
+    "official_test": {
+      "manifest": "data/splits/test.csv",
+      "total": 1004,
+      "defect_free_0": 894,
+      "defective_1": 110,
+      "defective_percentage": 10.96
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "model": "Model A (Baseline ResNet18)",
+  "source": "Transcribed verbatim from saved outputs of notebooks/02_baseline_classifier.ipynb (Google Colab, Tesla T4 GPU, Python 3.13).",
+  "evaluated_in_phase_0": false,
+  "validation": {
+    "split": "validation",
+    "num_samples": 467,
+    "best_epoch": 14,
+    "loss": 0.3419,
+    "accuracy": 0.9807,
+    "macro_precision": 0.9787,
+    "macro_recall": 0.9172,
+    "macro_f1": 0.9452113722576356,
+    "defective_precision": 0.9762,
+    "defective_recall": 0.8367,
+    "defective_f1": 0.9011,
+    "false_negatives": 8
+  },
+  "official_test": {
+    "split": "official_test",
+    "num_samples": 1004,
+    "frozen_status": "Official test set remains frozen; NOT evaluated during Phase 0.",
+    "accuracy": 0.9661,
+    "macro_precision": 0.9463,
+    "macro_recall": 0.8734,
+    "macro_f1": 0.9056,
+    "defective_precision": 0.9222,
+    "defective_recall": 0.7545,
+    "defective_f1": 0.83,
+    "false_negatives": 27
+  }
+}

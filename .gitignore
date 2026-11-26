@@ -1,0 +1,84 @@
+# =============================================================================
+# DefectGen Studio — .gitignore
+# Track: source code, notebooks, docs, config, small CSV/JSON/MD manifests.
+# Exclude: raw dataset, model checkpoints, generated image batches, caches.
+# =============================================================================
+
+# Raw dataset and archives
+data/raw/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Model checkpoints and unpacked PyTorch serialization backups
+models/baseline_resnet18/
+models/**/*.pth
+models/**/*.pt
+models/**/*.ckpt
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.onnx
+
+# Generated synthetic image assets (keep metadata CSVs/JSONs and .gitkeep trackable)
+synthetic_data/synthetic_data/
+synthetic_data/generated/*
+!synthetic_data/generated/.gitkeep
+synthetic_data/sources/*
+!synthetic_data/sources/.gitkeep
+synthetic_data/masks/*
+!synthetic_data/masks/.gitkeep
+synthetic_data/accepted/*
+!synthetic_data/accepted/.gitkeep
+synthetic_data/rejected/*
+!synthetic_data/rejected/.gitkeep
+synthetic_data/pilot_reports/*
+!synthetic_data/pilot_reports/.gitkeep
+synthetic_data/**/*.png
+synthetic_data/**/*.jpg
+synthetic_data/**/*.jpeg
+synthetic_data/**/*.bmp
+synthetic_data/**/*.tif
+synthetic_data/**/*.tiff
+
+# Temporary experiment outputs
+experiments/**/outputs/
+experiments/**/batches/
+experiments/**/tmp/
+
+# Python caches and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Jupyter / notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.log
+.vscode/
+.idea/

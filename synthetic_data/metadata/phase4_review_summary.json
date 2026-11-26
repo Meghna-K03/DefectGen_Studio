@@ -1,0 +1,19 @@
+{
+  "batch_id": "pilot_001",
+  "reviewers": [
+    "Rachana S"
+  ],
+  "review_protocol": "single_reviewer",
+  "single_reviewer_limitation_note": "Reviewed by a single human reviewer because teammate was unavailable. Documented transparently as a methodological limitation.",
+  "total_candidates": 8,
+  "completed_reviews": 8,
+  "accepted_count": 0,
+  "rejected_count": 8,
+  "pending_count": 0,
+  "acceptance_rate_of_completed": 0.0,
+  "is_phase4_complete": true,
+  "accepted_metadata_csv": "synthetic_data/metadata/accepted_metadata.csv",
+  "accepted_dir": "synthetic_data/accepted/pilot_001",
+  "rejected_dir": "synthetic_data/rejected/pilot_001",
+  "updated_timestamp_utc": "2026-11-26T17:39:14.226067+00:00"
+}

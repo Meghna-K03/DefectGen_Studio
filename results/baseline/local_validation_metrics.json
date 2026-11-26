@@ -1,0 +1,41 @@
+{
+  "model": "Model A (Baseline ResNet18)",
+  "checkpoint": "models/baseline/baseline_resnet18.pth",
+  "split": "validation",
+  "num_samples": 467,
+  "decision_rule": "argmax(softmax(logits))",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "torch": "2.14.1+cu130",
+    "pillow": "13.0.0",
+    "device_verified": "cpu (identical results also observed on local RTX 4050 CUDA)",
+    "timestamp_utc": "2026-11-26T13:28:54.747184+00:00"
+  },
+  "metrics": {
+    "loss_batch32_weighted": 0.35041905011247837,
+    "accuracy": 0.9764453961456103,
+    "macro_precision": 0.9656022408963585,
+    "macro_recall": 0.9057709208085147,
+    "macro_f1": 0.9330361216482213,
+    "defective_precision": 0.9523809523809523,
+    "defective_recall": 0.8163265306122449,
+    "defective_f1": 0.8791208791208791,
+    "specificity": 0.9952153110047847,
+    "balanced_accuracy": 0.9057709208085147,
+    "defective_pr_auc": 0.935119531716269,
+    "mcc": 0.8693166282063707,
+    "confusion_matrix": {
+      "tn": 416,
+      "fp": 2,
+      "fn": 9,
+      "tp": 40
+    }
+  },
+  "discrepancy_note": {
+    "summary": "Local Windows evaluation differs from original Colab Notebook 02 validation by 2 borderline samples (10745.png: true=0, p1=0.5434; 10869.png: true=1, p1=0.4453), yielding 97.64% accuracy / 93.30% Macro-F1 / 9 FN vs Colab's 98.07% accuracy / 94.52% Macro-F1 / 8 FN.",
+    "strongly_suspected_cause": "Cross-environment Pillow LANCZOS resampling rounding differences (+/-1 out of 255 pixel channel values observed on 9,646 values when comparing local Pillow 13.0.0 ResizeWithPadding(224) against Notebook 02 Cell 17's embedded lossless PNG preview of train/10613.png), combined with high sensitivity of the two borderline samples near p=0.50. This is the strongly suspected cause and has not yet been conclusively proven by re-running on the original Colab Pillow/Linux environment.",
+    "checkpoint_authenticity_evidence": "Checkpoint metadata matches Notebook 02 Epoch 14 exactly (best_epoch=14, best_validation_macro_f1=0.9452113722576356 to 16 decimal places, BatchNorm num_batches_tracked=826 = 14*59, 0 NaN/Inf tensors, strict ResNet18 2-class match).",
+    "phase_6_policy": "For Phase 6 final comparison, both Model A and Model B must be evaluated in the exact same runtime with identical preprocessing and evaluation settings on the frozen official test split."
+  }
+}

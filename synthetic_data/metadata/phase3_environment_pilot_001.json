@@ -1,0 +1,11 @@
+{
+  "model_id": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "runtime": "colab",
+  "gpu_name": "Tesla T4",
+  "gpu_vram_gb": 14.56,
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "diffusers": "0.43.0",
+  "transformers": "5.24.1",
+  "timestamp_utc": "2026-11-26T16:24:45.227444+00:00"
+}
